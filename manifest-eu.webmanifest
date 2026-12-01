@@ -1,0 +1,23 @@
+{
+  "name": "EU Chemik League",
+  "short_name": "Chemik EU",
+  "description": "EU Chemik League — NBA 2K Pro-Am: schedule, results, standings, stats and My panel",
+  "id": "/?league=eu",
+  "start_url": "/?league=eu&source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0f14",
+  "theme_color": "#003399",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/eu-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/eu-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/eu-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My panel", "short_name": "My panel", "url": "/?league=eu&source=app#panel", "icons": [{ "src": "icons/eu-icon-192.png", "sizes": "192x192" }] },
+    { "name": "My team", "short_name": "My team", "url": "/?league=eu&source=app#my-team", "icons": [{ "src": "icons/eu-icon-192.png", "sizes": "192x192" }] },
+    { "name": "Schedule", "short_name": "Schedule", "url": "/?league=eu&source=app#terminarz", "icons": [{ "src": "icons/eu-icon-192.png", "sizes": "192x192" }] }
+  ]
+}
