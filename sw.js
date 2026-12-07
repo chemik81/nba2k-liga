@@ -1,7 +1,7 @@
 // 2K Pro-Am Ekstraklasa — service worker
 // Strona zawsze pobierana z sieci (świeże dane i aktualizacje); kopia w pamięci tylko na wypadek braku internetu.
 const CACHE = 'ekstraklasa-v4';
-const SW_VERSION = 3; // wersja z obsługą powiadomień push
+const SW_VERSION = 5; // 4: powiadomienia push pobierane z Workera właściwej ligi (PL / EU)
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -42,18 +42,20 @@ self.addEventListener('fetch', e => {
 });
 
 // ── 🔔 Powiadomienia push: serwer wysyła sygnał, treść pobieramy z Workera ligi ──
-const LEAGUE_API = 'https://kw5-elite-proxy.igor-bernakiewicz.workers.dev';
+const IS_EU = /^eu\./i.test(self.location.hostname); // ta sama strona obsługuje dwie ligi — skrzynka powiadomień z Workera tej ligi
+const LEAGUE_API = IS_EU ? 'https://eu-proxy.igor-bernakiewicz.workers.dev' : 'https://kw5-elite-proxy.igor-bernakiewicz.workers.dev';
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
     let msgs = [];
     try {
       const sub = await self.registration.pushManager.getSubscription();
-      const r = await fetch(LEAGUE_API + '/push/inbox', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: sub && sub.endpoint }) });
-      msgs = (await r.json()).messages || [];
+      const get = async () => { const r = await fetch(LEAGUE_API + '/push/inbox', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: sub && sub.endpoint }) }); return (await r.json()).messages || []; };
+      msgs = await get(); if (!msgs.length) { await new Promise(r => setTimeout(r, 2000)); msgs = await get(); } // treść mogła jeszcze nie dojść
     } catch (err) {}
-    if (!msgs.length) msgs = [{ id: 'x', title: '🏀 2K Ekstraklasa', body: 'Nowości w lidze — zajrzyj na stronę', url: './' }];
+    if (!msgs.length) return; // 🔕 brak treści = nic nie pokazujemy (bez ogólnika „Nowości w lidze”)
+    const icon = IS_EU ? 'icons/eu-icon-192.png' : 'icons/icon-192.png';
     for (const m of msgs.slice(-3)) {
-      await self.registration.showNotification(m.title, { body: m.body, icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: m.id, data: { url: m.url || './' } });
+      await self.registration.showNotification(m.title, { body: m.body, icon, badge: icon, tag: m.id, silent: !!m.silent, data: { url: m.url || './' } });
     }
   })());
 });
