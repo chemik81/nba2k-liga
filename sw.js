@@ -21,6 +21,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // API ligi, czcionki, Discord — bez pośrednictwa
+  if (req.mode === 'navigate' && /\/guide\//.test(url.pathname)) return; /* osobne strony (np. poradnik kapitana) — bez podmiany na aplikację */
   if (req.mode === 'navigate') {
     _trimVersions();
     e.respondWith(

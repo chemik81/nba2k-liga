@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Captain’s guide</title>
+<meta name="claude:search" content="Step-by-step captain’s guide for EU Chemik League, an NBA 2K27 Pro-Am league. Shows captains how to claim their player card, set a game time, request an extension and report a result on the league website, with annotated screenshots. Dark navy and blue page with yellow markers. Also called captain instructions, how-to, league website tutorial.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#060b16;--panel:#0e172a;--line:#24345a;--ink:#eef3ff;--soft:#b4c1de;--blue:#4c8dff;--deep:#05225f;--gold:#f7c64a;--on:#06112b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,46px)}h3{font-size:25px}p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:auto}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.lead{color:var(--soft);margin-top:12px;font-size:17px}
+.shot{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b1326;margin:0}
+.ring{position:absolute;border:3px solid var(--gold);border-radius:9px;box-shadow:0 0 0 2px #060b16}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{background:linear-gradient(#06297a,#05225f 45%,var(--bg));padding-block:clamp(28px,5vw,64px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(28px,6vw,88px);align-items:center}
+.hero h1{font-size:clamp(46px,8vw,76px)}
+.hero .lead{color:#d5e0fb;font-size:18px;max-width:44ch}
+.go{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;padding:0 22px;border-radius:10px;background:var(--gold);color:var(--on);font-weight:700;text-decoration:none}
+.look{color:#b9c9ef;font-size:14px;margin-top:20px;max-width:44ch}
+.win{position:relative}.win .shot{border-color:var(--blue);border-radius:16px}
+.tag{position:absolute;display:flex;align-items:center;min-height:28px;padding:1px 9px;border-radius:8px;background:var(--gold);color:var(--on);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 3px 0 #8a6510}
+.tag::before{content:"";position:absolute;inset:-8px}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.win{max-width:470px}}
+</style>
+<header class="band hero"><div class="in">
+<div>
+<h1>Captain’s guide</h1>
+<p class="lead">Every league game runs through one match window on the website. You set the time there, move the game if you have to, and send in the score.</p>
+<a class="go" href="https://eu.chemikleagues.com/">Open eu.chemikleagues.com</a>
+<p class="look">Screenshots are from Round 6, in the site’s New look. If yours looks different, switch it with the Classic / New look button.</p>
+</div>
+<div class="win">
+<div class="shot"><img src="img/match.png" width="441" height="598" alt="A match window on the league website: Katowice Juice vs Gambling hustlers, with date and time pickers, Request extension, Report result and W/O"></div>
+<a class="tag" href="#time" style="left:28%;top:31.4%">Set time</a>
+<a class="tag" href="#extend" style="right:2.5%;top:58%">Can’t play? Extend</a>
+<a class="tag" href="#result" style="left:47%;top:92.2%">Send the score</a>
+</div>
+</div></header>
+
+<style>
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps{display:grid;gap:clamp(36px,5vw,60px);margin-top:clamp(28px,4vw,44px)}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px clamp(24px,5vw,64px);align-items:center}
+.steps h3{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.steps h3::before{content:counter(s);flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--on);font-size:22px}
+.steps p{color:var(--soft)}.steps p+p{margin-top:8px}b{color:var(--ink);font-weight:700}
+.steps .wide{grid-template-columns:minmax(0,1fr)}
+@media(max-width:720px){.steps>li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="card"><div class="in">
+<h2>Claim your player card</h2>
+<p class="lead">You do this once. It ties your player to your Discord, so we can set you up as captain.</p>
+<ol class="steps">
+<li><div><h3>Log in with Discord</h3><p>Open the site and press <b>Log in</b> at the top of the page.</p></div>
+<div class="shot" style="max-width:340px"><img src="img/login.png" width="290" height="52" alt="Top bar of the website with the Log in button"><i class="ring" style="left:67%;top:12%;width:31%;height:68%"></i></div></li>
+<li><div><h3>Find your team</h3><p>Open <b>Teams</b> from the menu, pick your division at the top, and scroll to your team.</p><p>On PC the menu is on the left. On a phone, press <b>More</b> at the bottom right.</p></div>
+<div class="shot" style="max-width:260px"><img src="img/menu.png" width="229" height="276" alt="Website menu with Teams selected"><i class="ring" style="left:3.5%;top:26.6%;width:93%;height:15.6%"></i></div></li>
+<li><div><h3>Claim it</h3><p>Press your own nickname in the roster, then <b>Claim your card</b> at the top of the window.</p></div>
+<div class="shot"><img src="img/claim.png" width="580" height="128" alt="Player window with the Claim your card button"><i class="ring" style="left:76.3%;top:41%;width:23%;height:24%"></i></div></li>
+</ol>
+</div></section>
+
+<style>
+.blue{background:var(--blue);color:var(--on)}.blue b{color:inherit}.blue .lead{color:#071a45}
+.week{display:grid;grid-template-columns:3fr 4fr;gap:8px;margin-top:28px}
+.week>div{background:var(--on);color:var(--ink);border-radius:14px;padding:18px clamp(12px,2vw,22px)}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin-top:14px;font-size:14px;font-weight:600;text-align:center}
+.days span{background:#1a2b52;border-radius:7px;padding:8px 0}.days span:last-child{background:var(--gold);color:var(--on)}
+.week p{margin-top:12px;font-size:15px;color:var(--soft)}
+.zone{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.zone strong{display:block;font:800 clamp(34px,5vw,46px)/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.zone span{font-size:15px;font-weight:600}
+@media(max-width:720px){.week{grid-template-columns:minmax(0,1fr)}.zone{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band blue"><div class="in">
+<h2>Two rounds a week, both close at 22:00 CET</h2>
+<p class="lead">Play whenever suits both teams, as long as it’s inside the round.</p>
+<div class="week">
+<div><h3>First round</h3><div class="days"><span>Mon</span><span>Tue</span><span>Wed</span></div><p>Deadline <b style="color:var(--gold)">Wednesday 22:00</b></p></div>
+<div><h3>Second round</h3><div class="days"><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><p>Deadline <b style="color:var(--gold)">Sunday 22:00</b></p></div>
+</div>
+<div class="zone">
+<div><strong>21:00</strong><span>UK, Portugal</span></div>
+<div><strong>22:00</strong><span>CET, the time on the site</span></div>
+<div><strong>23:00</strong><span>Finland, Greece, Romania</span></div>
+<div><strong>00:00</strong><span>Türkiye</span></div>
+</div>
+<p style="margin-top:28px;max-width:none"><b>Division 1:</b> 14 teams, 13 rounds. You play every team once in a BO2, with no bye rounds.</p>
+</div></section>
+
+<style>.two{display:grid;grid-template-columns:170fr 155fr;gap:10px;max-width:460px;align-items:start}.stack{display:grid;gap:10px}</style>
+<section class="band" id="time"><div class="in">
+<h2>Set the game time</h2>
+<ol class="steps">
+<li><div><h3>Open Schedule</h3><p>Select your division at the top, then the round. You’ll see every game in that round, yours included.</p></div>
+<div class="stack"><div class="shot"><img src="img/division.png" width="510" height="48" alt="Division buttons: All, D1, D2, D3"></div><div class="shot"><img src="img/rounds.png" width="424" height="47" alt="Round buttons with their dates, Round 6 selected"></div></div></li>
+<li><div><h3>Choose a day and a start time</h3><p>Do it in your own match window. Times marked with a warning sign start after 22:00, and the other captain has the right to decline those.</p></div>
+<div class="two"><div class="shot"><img src="img/day.png" width="170" height="173" alt="Day list showing Sat 12 Dec and Sun 13 Dec"></div><div class="shot"><img src="img/time.png" width="152" height="169" alt="Start time list, with warning signs from 22:30"></div></div></li>
+<li><div><h3>Press Propose</h3><p>The other captain gets a Discord notification, then accepts your time or proposes another. If you both pick the same time, it’s set automatically.</p></div>
+<div class="shot"><img src="img/propose.png" width="416" height="156" alt="Date and time pickers with the Propose button"><i class="ring" style="left:77.2%;top:41%;width:22%;height:20%"></i></div></li>
+<li><div><h3>Check that it’s booked</h3><p>A confirmed game shows up under <b>Scheduled matches</b>, at the top of Schedule.</p></div>
+<div class="shot"><img src="img/booked.png" width="430" height="88" alt="Scheduled matches list with one game today at 22:00 CET"></div></li>
+</ol>
+</div></section>
+
+<style>
+.ext{background:#0a1430}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(24px,5vw,64px);align-items:center}
+.line{margin-top:40px}.bar{display:grid;grid-template-columns:4fr 3fr;gap:6px}
+.bar div{border-radius:10px;padding:14px 16px;font-weight:700;line-height:1.3}.bar span{display:block;font-size:14px;font-weight:400}
+.bar div:first-child{background:#24345a}.bar div:last-child{background:var(--blue);color:var(--on)}
+.marks{display:grid;grid-template-columns:4fr 3fr;gap:6px;margin-top:8px;text-align:right;font-size:14px;color:var(--soft);line-height:1.35}.marks b{display:block;color:var(--gold)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);margin-top:44px}
+.opts ul,.wrong ul{margin:12px 0 0;padding-left:20px;color:var(--soft)}.opts li{margin-top:8px}.opts li::marker{color:var(--gold)}
+.opts p{margin-top:6px}
+@media(max-width:720px){.top,.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ext" id="extend"><div class="in">
+<div class="top"><div>
+<h2>Can’t play this round? Extend it</h2>
+<p class="lead">Press <b>Request extension</b> in your match window before the round’s deadline. Each game can be extended once, and only to the end of the next round. Do it on the site, so nobody has to chase you about it.</p>
+</div>
+<div class="shot"><img src="img/extension.png" width="422" height="180" alt="Request extension panel with My request and Mutual request"></div></div>
+<div class="line"><p style="margin-bottom:12px">For example, a Round 6 game:</p>
+<div class="bar"><div>Round 6<span>10–13 Dec</span></div><div>Round 7<span>14–16 Dec</span></div></div>
+<div class="marks"><span>Ask before<b>Sun 13 Dec, 22:00</b></span><span>Play before<b>Wed 16 Dec, 22:00</b></span></div>
+</div>
+<div class="opts">
+<div><h3>My request</h3><p>Only your team can’t play.</p><ul>
+<li>The other captain can’t refuse it or take a forfeit win.</li>
+<li>They choose the new time and you accept it: any day in the next round, starting between 20:00 and 22:00 CET.</li>
+<li>They must give you at least 24 hours’ notice, and the time can’t clash with another confirmed league game.</li></ul></div>
+<div><h3>Mutual request</h3><p>Both teams want to move the game.</p><ul>
+<li>The other captain gets a DM and has to accept.</li>
+<li>Then you agree on the new time together.</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="result"><div class="in">
+<h2>Report the result</h2>
+<ol class="steps">
+<li><div><h3>Upload your screenshots</h3><p>After the game, go back to your match window in Schedule and press <b>Report result</b>. AI reads the screenshots and tells you when they’re saved.</p><p>A BO2 is two games, so report both.</p></div>
+<div class="shot"><img src="img/report.png" width="416" height="60" alt="Report result button with the W/O button next to it"><i class="ring" style="left:.6%;top:43%;width:82%;height:51%"></i></div></li>
+<li class="wide"><div><h3>The other captain approves</h3><p>If the other team uploaded, you only need to approve. Our bot sends you a DM when a game is waiting for you. The result becomes official once it’s approved.</p></div></li>
+</ol>
+</div></section>
+
+<style>
+.wrong{background:var(--gold);color:var(--on)}.wrong b{color:inherit}
+.wrong dl{margin:28px 0 0;display:grid}.wrong dl>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:6px 40px;padding:18px 0;border-top:2px solid #06112b33}
+dt{font:800 25px/1.1 "Barlow Condensed","Arial Narrow",sans-serif}dd{margin:0;max-width:62ch}
+@media(max-width:720px){.wrong dl>div{grid-template-columns:minmax(0,1fr)}}
+footer .in{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}footer nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px}
+</style>
+<section class="band wrong" id="problems"><div class="in">
+<h2>When something goes wrong</h2>
+<dl>
+<div><dt>The other team doesn’t show up</dt><dd>At 15 minutes late they forfeit the first game, at 25 minutes the whole BO2. Report it with <b>W/O</b> in your match window. The other captain or an admin has to confirm it.</dd></div>
+<div><dt>You have to cancel an agreed time</dt><dd>Cancel at least 6 hours before the start. It counts as your extension request, so the other team picks the new date.</dd></div>
+<div><dt>You can’t agree on a time</dt><dd>Message an admin. The admins make the final decision, also when both teams ask for an extension.</dd></div>
+<div><dt>An extended game still isn’t played</dt><dd>Admins check messages, availability and attendance, then decide who is responsible. That can mean a forfeit. If neither team could play after a mutual extension, it ends 0–0 with no more extensions.</dd></div>
+<div><dt>Games left after Round 13</dt><dd>In Division 1 there may be a short extra window to finish them. It isn’t a new round.</dd></div>
+</dl>
+</div></section>
+
+<footer class="band"><div class="in">
+<div><h2>Stuck? DM AsuRa on Discord</h2><p class="lead">Any question or problem with the site is fine. You’ll usually get a quick reply.</p></div>
+<nav><a href="https://eu.chemikleagues.com/">League website</a><a href="https://eu.chemikleagues.com/rules">Full rules</a><a href="https://discord.gg/chemikleagues">League Discord</a></nav>
+</div></footer>
+<script>
+/* osadzony w stronie ligi (iframe): linki zewnętrzne w całym oknie, kotwice przewijają stronę ligi, wysokość ramki = treść */
+(function(){var f=window.frameElement;if(!f)return;
+document.querySelectorAll('a[href^="http"]').forEach(function(a){a.target='_top';});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var el=document.querySelector(a.getAttribute('href'));if(!el)return;e.preventDefault();
+var y=f.getBoundingClientRect().top+parent.scrollY+el.getBoundingClientRect().top-20;parent.scrollTo({top:y,behavior:'smooth'});});
+var fit=function(){f.style.height=document.body.offsetHeight+'px';};fit();addEventListener('load',fit);addEventListener('resize',fit);new ResizeObserver(fit).observe(document.body);})();
+</script>
+</body></html>
